@@ -23,3 +23,10 @@ config = {
     'testing': TestingConfig,
     'default': DevelopmentConfig
 }
+
+# Esto crea el objeto 'settings' que el __init__.py está buscando
+class Settings:
+    PROJECT_NAME: str = "NotebookUM"
+    SECRET_KEY: str = Config.SECRET_KEY
+
+settings = Settings()
